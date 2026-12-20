@@ -165,7 +165,7 @@ KAIST Pintos는 x86-64 아키텍처 기반 교육용 운영체제를 구현하�
 
 ## [대외활동] Google Developer Groups on Campus 동아리 (GDGoC)
 
-- **기간**: 2024.09 ~ 2024.12
+- **기간**: 2024.09 - 2024.12 · 3개월
 - **역할**: GDGoC 동아리 WebPart 리더
 - 웹 개발에 필요한 멘토링 (HTML, React, Spring Boot 기초) 기획.
 - Spring Boot 멘토링 진행.
