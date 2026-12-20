@@ -36,6 +36,16 @@
 - **강남대학교 학사 졸업** · 학점 **4.23** / 4.5
     - **[주전공] 소프트웨어전공** / [복수전공] 데이터사이언스
 
+## [인턴] 아이나비시스템즈 [2024.07 ~ 2024.08]
+
+- 자율주행 자동차 LiDAR 센서의 LAS파일을 시각화하는 LiDAR 뷰어 제작
+    - 최소 요구사항인 2D를 완성한 뒤 **사용자 조작 편의를 고려**해 Camera 구조체, 행렬 변환과 삼각함수를 적용해 3D 뷰어로 확장 구현
+
+## [외주] 개인 외주 12건 [2023.12 ~ 2024.03]
+
+- 총 12건의 외주 작업과 10건의 긍정 리뷰로 만족도 100% 유지
+    - Python **이미지 일괄 편집 프로그램** 제작. / rmsid.net 퍼블리싱 / 기존 SpringBoot 시스템 소셜 로그인 기능 추가
+
 ---
 
 # 수상
@@ -56,9 +66,33 @@
 
 # 주요 프로젝트
 
+## [Personal] 음원 스트리밍 변환 파이프라인 — FLOFLOW
+
+스트리밍을 위해 원본 음원 파일을 안정적으로 검증하고 변환하는 파이프라인 설계 프로젝트입니다.
+
+<img width="2236" height="1576" alt="image" src="https://github.com/user-attachments/assets/09681d32-39e8-4e82-8e02-2af8f919615b" />
+
+
+<aside>
+
+**기간/인원**: 2026.11.23 - 2026.12.14 · 2주 · 개인
+
+**역할**: 개인, 음원 검증 및 변환 파이프라인 설계
+
+**스킬**: Java 21, Spring Boot 4.2, MySQL 8.4, RabbitMQ 4.4, AWS, EKS, KEDA
+
+**GitHub**: https://github.com/yoonki1207/FLO-FLOW
+
+</aside>
+
+- 유통사의 음원 업로드부터 스트리밍이 가능한 구조까지의 파이프라인 구현.
+- 낮은 네트워크 속도에서도 **지속적인 재생을 위해 HLS** 구현.
+- 미디어파일의 검증과 변환 과정에서 **장애가 나도 안정적**으로 처리할 수 있는 구조 설계.
+- 작업량의 필요에 따라 리소스를 증감시키는 **Autoscaling 구조** 설계.
+
 ## [Krafton Jungle] LLM 워크플로우 자동화 플랫폼 — Nodease
 
-n8n 스타일의 노드 기반 워크플로우에 LLMOps와 기업용 RBAC를 결합한 AI 워크플로우 자동화 서비스입니다.
+Opensource에서 추가 개발한 프로젝트입니다. n8n 스타일의 노드 기반 워크플로우에 LLMOps와 기업용 RBAC를 결합한 AI 워크플로우 자동화 서비스입니다.
 
 <img width="1511" height="636" alt="Screenshot 2026-09-18 at 12 56 30 AM" src="https://github.com/user-attachments/assets/eec2bb5b-575b-4203-a072-ccbf65b7f18c" />
 
@@ -77,10 +111,9 @@ n8n 스타일의 노드 기반 워크플로우에 LLMOps와 기업용 RBAC를 �
 </aside>
 
 - 대규모 Markdown 문서 개발 방법론에서 TDD 도입으로 **문서 5시간 작성 -> 병합 주기 3시간**으로 단축.
-- LLM model routing **비용 57% 절감, 응답 시간 20%** 단축.
-- 사용자 **권한 기반 RAG** 검색 제한 구현.
-- 이벤트 유실 문제에서 사용자 행동과 감사로그를 같은 트랜잭션으로 처리하는 **dual write문제를 outbox 패턴**으로 해결.
-- 프롬프트만으로 워크플로우를 구성하는 **Agent Builder** 구현.
+- 조직의 사용자별 권한 제한을 위해 RBAC 기반으로 일반 RAG → 사용자 **권한 기반 RAG** 검색 제한 구현.
+- **이벤트 유실 문제**에서 사용자 행동과 감사로그를 같은 트랜잭션으로 처리하는 **dual write문제를 outbox 패턴**으로 해결.
+- Agent Builder로 인한 워크플로우 생성에서 **꼬여버린 참조 문제를 하나의 트랜잭션으로 처리**하여 해결.
 
 ## [Krafton Jungle] KAIST Pintos
 
@@ -103,29 +136,6 @@ KAIST Pintos는 x86-64 아키텍처 기반 교육용 운영체제를 구현하�
 - **초기 메모리 적재 비용**을 줄이기 위해 page fault를 통해 필요한 페이지만 적재하는 **demand paging(lazy loading)** 구현.
 - Priority donation 역전 방지 구현 중 쓰레드 대기열의 선택 복잡도를 **O(n log n)에서 O(n)으로 개선.**
 - swap 메모리를 위해 물리 메모리 **frame eviction을 second-chance/clock** 방식으로 구현.
-
-## [강남대학교] 모여라 지금(MOJI)
-
-사용자가 즉석 모임을 만들고 참여할 수 있는 웹 애플리케이션입니다.
-
-<img width="647" height="386" alt="Screenshot 2026-09-18 at 1 25 38 AM" src="https://github.com/user-attachments/assets/2ea32c38-868d-41b3-b327-f6379375c926" />
-
-
-<aside>
-
-**기간/인원**: 2023.07.01 - 2024.02.20 · 7개월 · 6명
-
-**역할**: 백엔드 — 번개 모임 API, 실시간 채팅
-
-**기술**: Java 17, Spring Boot 3.1, STOMP/WebSocket, MongoDB
-
-**GitHub**: https://github.com/AUNAE-WEB-Dev
-
-</aside>
-
-- STOMP와 MongoDB를 사용하여 **채팅방 재접속 시 이전 대화 내역 조회** 구현.
-- 채팅 이력 조회를 **무한 스크롤** 커서 기반 채팅 이력 조회 기능 구현.
-- 채팅방 생성 및 사용자 참여·퇴장 **이벤트 발생 시 해당 채팅방에 시스템 알림 메시지**가 전송되도록 구현.
 
 ## [벤처스타트업아카데미 해커톤] 대학생 심부름 애플리케이션 — Took
 
@@ -153,6 +163,13 @@ KAIST Pintos는 x86-64 아키텍처 기반 교육용 운영체제를 구현하�
 
 # 활동
 
+## [대외활동] Google Developer Groups on Campus 동아리 (GDGoC)
+
+- **기간**: 2024.09 ~ 2024.12
+- **역할**: GDGoC 동아리 WebPart 리더
+- 웹 개발에 필요한 멘토링 (HTML, React, Spring Boot 기초) 기획.
+- Spring Boot 멘토링 진행.
+
 ## [인턴] 아이나비시스템즈 — LiDAR 뷰어
 
 - **기간**: 2024.07.01 - 2024.07.26 · 4주
@@ -163,10 +180,9 @@ KAIST Pintos는 x86-64 아키텍처 기반 교육용 운영체제를 구현하�
 
 ## [외주] 크몽 개인 외주
 
-- **기간**: 2023.12 - 2024.03 · 3개월
-- Python **이미지 일괄 편집 프로그램** 제작.
-- 광고 기획 및 제작 전문 기업 rmsid.net **웹 페이지 퍼블리싱.**
-- 요구사항에 따라 Java와 Spring Boot로 기존 서비스에 Apple·Facebook·Google·Naver·Kakao **소셜 로그인 연동.**
+- **기간**: 2023.12 - 2024.03 · 3개월 · 12건 (긍정 리뷰 10건)
+- 기존 Spring Boot 서비스에 Apple·Facebook·Google·Naver·Kakao **소셜 로그인 연동.**
+- 그 밖에 Python 이미지 일괄 편집 프로그램 제작, rmsid.net 웹 페이지 퍼블리싱.
 
 <br/>
 
